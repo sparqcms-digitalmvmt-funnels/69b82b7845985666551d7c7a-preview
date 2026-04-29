@@ -77,7 +77,7 @@ if (localStorage.getItem('sK_r')) {
 const route = async () => {
   if (localStorage.getItem('sK_r')) return JSON.parse(localStorage.getItem('sK_r'));
   const sessionId = MVMT.getSessionId() || localStorage.getItem("mvmt_session_id") || "";
-  const url = 'https://func-ab-test-events-staging-001.azurewebsites.net/api/checkRoute?id=69b82b7845985666551d7c7a&v=177626783092341&sessionId='+sessionId;
+  const url = 'https://func-ab-test-events-staging-001.azurewebsites.net/api/checkRoute?id=69b82b7845985666551d7c7a&v=177746731535489&sessionId='+sessionId;
   try {
     const response = await fetch(url);
     if (!response.ok) throw new Error('Network response was not ok');
@@ -679,7 +679,8 @@ document.addEventListener("DOMContentLoaded", async() => {
 {
   "campaignId": "39",
   "pageType": "ThankYou",
-  "funnelId": "69b82b7845985666551d7c7a"
+  "funnelId": "69b82b7845985666551d7c7a",
+  "locale": "US"
 }
 </script>
 
